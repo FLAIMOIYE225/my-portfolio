@@ -11,6 +11,7 @@ import About from './pages/About'
 import Experience from './pages/Experience';
 import ContactModal from './pages/ContactModal';
 import Footer from './components/common/Footer.jsx'
+import SeoMetadata from './components/common/SeoMetadata.jsx'
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -25,6 +26,7 @@ function App() {
 
   return (
     <>
+      <SeoMetadata />
       <div className='main-content'>
         <Header 
           setIsModalOpen={setIsModalOpen}
