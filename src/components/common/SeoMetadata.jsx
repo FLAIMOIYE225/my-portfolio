@@ -6,7 +6,7 @@ const SITE_URL = 'https://flaimoiye.com/';
 const LOCALE_MAP = {
   en: 'en_US',
   fr: 'fr_FR',
-  ar: 'ar',
+  ar: 'ar_MA',
   es: 'es_ES',
 };
 
