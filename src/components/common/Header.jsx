@@ -6,10 +6,11 @@ import { internalLinkNavigation } from '../../utils/navigation';
 import { useTranslation } from 'react-i18next';
 import settings from '../../data/settings.json'
 
-const Header = ({ isModalOpen, setIsModalOpen = () => {} }) => {
+const Header = ({ setIsModalOpen = () => {} }) => {
     const { t, i18n } = useTranslation();
     const language = i18n.resolvedLanguage || i18n.language;
     const [activeTab, setActiveTab] = useState("home");
+    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     // 1. Nouvel état pour détecter le défilement
     const [isScrolled, setIsScrolled] = useState(false);
 
@@ -58,11 +59,14 @@ const Header = ({ isModalOpen, setIsModalOpen = () => {} }) => {
                 activeTab={activeTab} 
                 setActiveTab={setActiveTab}
                 setIsModalOpen={setIsModalOpen}
+                isOpen={isMobileMenuOpen}
+                onNavigate={() => setIsMobileMenuOpen(false)}
             />
 
             <button 
                 className='contact-btn'
                 onClick={() => setIsModalOpen(true)}
+                type="button"
             >
                 <span>{t('header.letsTalk')}</span>
                 <svg xmlns="http://www.w3.org/2000/svg" className='arrow' width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -71,7 +75,7 @@ const Header = ({ isModalOpen, setIsModalOpen = () => {} }) => {
                 </svg>
             </button>            
             <div
-                className="inline-flex items-center rounded-full border border-zinc-300/70 bg-white/70 p-1 shadow-sm"
+                className="language-switcher inline-flex items-center rounded-full border border-zinc-300/70 bg-white/70 p-1 shadow-sm"
                 role="group"
                 aria-label={t('header.selectLanguage')}
             >
@@ -81,7 +85,7 @@ const Header = ({ isModalOpen, setIsModalOpen = () => {} }) => {
                         type="button"
                         onClick={() => i18n.changeLanguage(code)}
                         aria-pressed={language.startsWith(code)}
-                        className={`rounded-full px-3 py-1.5 text-xs font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f2b75f] ${
+                        className={`rounded-full px-1 py-1.5 text-[10px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f2b75f] sm:px-3 sm:text-xs ${
                             language.startsWith(code)
                                 ? 'bg-[#f2b75f] text-zinc-950 shadow-sm'
                                 : 'text-zinc-600 hover:bg-zinc-100'
@@ -91,6 +95,16 @@ const Header = ({ isModalOpen, setIsModalOpen = () => {} }) => {
                     </button>
                 ))}
             </div>
+            <button
+                className="mobile-menu-toggle"
+                type="button"
+                aria-label={isMobileMenuOpen ? t('header.closeMenu') : t('header.openMenu')}
+                aria-expanded={isMobileMenuOpen}
+                aria-controls="primary-navigation"
+                onClick={() => setIsMobileMenuOpen((isOpen) => !isOpen)}
+            >
+                <span aria-hidden="true">{isMobileMenuOpen ? '×' : '☰'}</span>
+            </button>
         </header>
     );
 }

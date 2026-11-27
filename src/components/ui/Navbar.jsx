@@ -3,32 +3,27 @@ import "./Navbar.css";
 import tabs from "../../constants/tabs";
 import { useTranslation } from 'react-i18next';
 
-const Navbar = ({activeTab, setActiveTab, setIsModalOpen}) => {
+const Navbar = ({activeTab, setActiveTab, setIsModalOpen, isOpen = false, onNavigate = () => {}}) => {
   const { t } = useTranslation();
-  for (let tab of tabs) {
-    if (tab.id == "contact") {
-      tab.onClick = () => setIsModalOpen(true)
-    }
-  }
 
   return (
-    <nav className="navbar">
+    <nav id="primary-navigation" className={`navbar${isOpen ? ' is-open' : ''}`} aria-label={t('header.mainNavigation')}>
       <ul className="tab-container">
         {tabs.map((tab) => (
           <li
             key={tab.id}
             className={`tab ${activeTab === tab.id ? "active" : ""}`}
-            onClick={(e) => {
-              setActiveTab(tab.id);
-              e.currentTarget.querySelector("a").click()
-              if (tab.onClick) {
-                tab.onClick()
-                console.log("DEBUG")
-              }
-            }}
           >
-            <a 
-              href={`#${tab.id}`}
+            <a
+              href={tab.id === 'contact' ? '#contact' : `#${tab.id}`}
+              onClick={(event) => {
+                if (tab.id === 'contact') {
+                  event.preventDefault();
+                  setIsModalOpen(true);
+                }
+                setActiveTab(tab.id);
+                onNavigate();
+              }}
             >
               {t(`navigation.${tab.translationKey}`)}
             </a>

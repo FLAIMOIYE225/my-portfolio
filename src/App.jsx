@@ -27,7 +27,6 @@ function App() {
     <>
       <div className='main-content'>
         <Header 
-          isModalOpen={isModalOpen}
           setIsModalOpen={setIsModalOpen}
         />
         <Home/>

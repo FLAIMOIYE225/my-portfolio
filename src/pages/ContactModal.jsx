@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import profile from '../data/profile.json'
-import { Download } from 'lucide-react';
+// import { Download } from 'lucide-react';
 import { getAssetUrl } from '../utils/assetsUtils';
 import { useTranslation } from 'react-i18next';
 

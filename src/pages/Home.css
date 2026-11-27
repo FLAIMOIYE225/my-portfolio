@@ -1,12 +1,7 @@
 
 
 .home {
-    /* padding: 10rem 5rem; */
-    padding: 6rem 5rem;
-
-    /* TESTS */
-    /* background-color: aqua; */
-    /* END TESTS */
+    padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 5vw, 5rem);
     background-color: #e9e7da;
 }
 
@@ -68,9 +63,10 @@
 
 .home .presentation {
     display: inline-block;
-    font-size: 3.75rem;
-    line-height: 1;
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.1;
     margin-bottom: 1.5rem;
+    overflow-wrap: anywhere;
 }
 
 .home .name{
@@ -115,8 +111,9 @@
 
 /* 2. Le conteneur de l'image (Arrondi + Ombre) */
 .home .picture .image-container {
-    width: 320px;           /* Largeur fixe pour faire un beau cercle/carré arrondi */
-    height: 320px;          /* Hauteur identique à la largeur */
+    width: min(320px, 100%);
+    aspect-ratio: 1;
+    height: auto;
     
     background-color: white; /* Tu pourras enlever le aqua une fois que ça te plaît ! */
     
@@ -156,21 +153,21 @@
 
 .home .about-me .text {
     display: inline-block;
-    text-align: justify;
+    text-align: start;
 
     /* margin-bottom: 2.5rem; */
     margin-bottom: 2.5rem;
-    font-size: 1.5rem;
-    line-height: 2rem;
+    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    line-height: 1.5;
     
     color: #787d87;
 }
 
 .stats {
-    /* width: 100%; */
-    width: 450px;
-    /* background-color: #09090b; */
+    width: 100%;
+    max-width: 450px;
     justify-content: space-between;
+    gap: 12px;
 }
 
 .stats {
@@ -286,4 +283,44 @@
     /* L'ombre s'accentue un peu au survol */
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* hover:shadow-hover */
     background-color: #f4f4f5; /* Léger grisé pour montrer le survol */
+}
+
+@media (max-width: 767px) {
+    .home .profile {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2.5rem;
+    }
+
+    .home .about-me,
+    .home .picture {
+        flex-basis: auto;
+        min-width: 0;
+    }
+
+    .home .picture .image-container {
+        width: min(280px, 80vw);
+    }
+
+    .home .stats {
+        align-items: flex-start;
+    }
+
+    .stat-container {
+        min-width: 0;
+    }
+
+    .stat-container .stat {
+        font-size: clamp(1.5rem, 7vw, 2.25rem);
+    }
+
+    .stat-container .stat-label {
+        display: block;
+        max-width: 10rem;
+    }
+
+    .cta-flex > * {
+        justify-content: center;
+        flex: 1 1 100%;
+    }
 }

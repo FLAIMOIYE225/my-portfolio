@@ -13,7 +13,7 @@ const About = () => {
   // ];
 
   return (
-    <section id="about" className="py-20 px-20 relative overflow-hidden bg-zinc-50">
+    <section id="about" className="relative overflow-hidden bg-zinc-50 px-4 py-12 sm:px-6 sm:py-16 lg:px-20 lg:py-20">
 
       <div className='section-header-container'>
         {/* <span className="text-sm font-semibold tracking-wider text-[#f2b75f] uppercase"> */}

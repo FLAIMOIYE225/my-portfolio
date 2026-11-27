@@ -9,7 +9,10 @@
   "header": {
     "profilePictureAlt": "Foto de KOFFI",
     "letsTalk": "Hablemos",
-    "selectLanguage": "Seleccionar idioma"
+    "selectLanguage": "Seleccionar idioma",
+    "mainNavigation": "Navegación principal",
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú de navegación"
   },
   "home": {
     "statusLabel": "Estado",

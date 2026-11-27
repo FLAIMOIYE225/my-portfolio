@@ -13,7 +13,7 @@
 .section-header-container {
     text-align: center; /* text-center */
     max-width: 42rem; /* max-w-2xl (environ 672px pour éviter que les lignes de texte soient trop longues) */
-    margin: 0 auto 4rem auto; /* mx-auto et mb-16 (4rem = 64px) */
+    margin: 0 auto clamp(2rem, 6vw, 4rem) auto;
     
     /* Crée un espacement vertical régulier entre les enfants (space-y-4) */
     display: flex;
@@ -32,7 +32,7 @@
 .section-header-container .section-label {
     display: inline-block;
     /* font-size: 0.875rem; */ /* text-sm */
-    font-size: 2rem;
+    font-size: clamp(1.25rem, 3vw, 2rem);
     font-weight: 600;
     text-transform: uppercase; /* Donne un style plus professionnel */
     letter-spacing: 0.05em; /* Écarte légèrement les lettres */
@@ -49,8 +49,9 @@
 
 /* 2. Le conteneur de l'image (Arrondi + Ombre) */
 .picture .image-container {
-    width: 320px;           /* Largeur fixe pour faire un beau cercle/carré arrondi */
-    height: 320px;          /* Hauteur identique à la largeur */
+    width: min(320px, 100%);
+    aspect-ratio: 1;
+    height: auto;
     
     background-color: white; /* Tu pourras enlever le aqua une fois que ça te plaît ! */
     
@@ -97,4 +98,10 @@
     
     /* Déclenchement de l'animation de halo lumineux */
     animation: pulseGlow 2s infinite ease-in-out; 
+}
+
+@media (max-width: 767px) {
+  section {
+    scroll-margin-top: 68px;
+  }
 }

@@ -9,7 +9,10 @@
   "header": {
     "profilePictureAlt": "صورة KOFFI",
     "letsTalk": "لننتقل للحوار",
-    "selectLanguage": "اختر اللغة"
+    "selectLanguage": "اختر اللغة",
+    "mainNavigation": "التنقل الرئيسي",
+    "openMenu": "فتح قائمة التنقل",
+    "closeMenu": "إغلاق قائمة التنقل"
   },
   "home": {
     "statusLabel": "الحالة",

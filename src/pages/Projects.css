@@ -21,9 +21,13 @@
 }
 
 .card-container {
-    padding: 5rem;
+    padding: clamp(1rem, 5vw, 5rem);
     flex-wrap: wrap;
     /* justify-content: space-between; */
+}
+
+.projects {
+    min-width: 0;
 }
 /* .card-container > * {
     flex-basis: 30%;
