@@ -1,4 +1,3 @@
-import React from 'react';
 import ExperienceItem from '../components/ExperienceItem';
 import experiencesData from '../data/experiences.json'
 import { useTranslation } from 'react-i18next';

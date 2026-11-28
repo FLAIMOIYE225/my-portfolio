@@ -1,4 +1,3 @@
-import React from 'react';
 import './ProjectCard.css';
 import { getAssetUrl } from '../utils/assetsUtils';
 import tehStack from '../data/tech-stack.json'

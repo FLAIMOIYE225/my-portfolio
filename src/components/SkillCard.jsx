@@ -1,4 +1,3 @@
-import React from 'react';
 import { redirectToNewTab } from '../utils/navigation';
 import techStack from '../data/tech-stack.json'
 
