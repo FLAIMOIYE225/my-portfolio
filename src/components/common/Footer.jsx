@@ -1,4 +1,3 @@
-import React from 'react';
 import profile from '../../data/profile.json';
 import { useTranslation } from 'react-i18next';
 

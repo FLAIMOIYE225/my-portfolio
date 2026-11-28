@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import profile from '../data/profile.json'
 // import { Download } from 'lucide-react';
 import { getAssetUrl } from '../utils/assetsUtils';
@@ -67,7 +67,7 @@ const ContactModal = ({ isOpen, onClose }) => {
       } else {
         setStatusMessage(t('contact.submitError'));
       }
-    } catch (error) {
+    } catch {
       setStatusMessage(t('contact.connectionError'));
     } finally {
       setIsSending(false);

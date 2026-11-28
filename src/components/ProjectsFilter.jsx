@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import './ProjectsFilter.css';
 import { filterOptions } from '../constants/projects';
 import { useTranslation } from 'react-i18next';

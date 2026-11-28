@@ -1,4 +1,3 @@
-import React from 'react';
 import SkillCard from '../components/SkillCard';
 import skillsData from '../data/skills.json'
 import { useTranslation } from 'react-i18next';

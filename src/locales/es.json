@@ -106,5 +106,9 @@
     "copyright": "© {{year}} {{name}}. Todos los derechos reservados.",
     "madeWith": "Hecho a mano con React & Tailwind",
     "scrollToTop": "Volver arriba"
+  },
+  "seo": {
+    "title": "KOFFI Flaimoiye | Desarrollador de software y estudiante de datos",
+    "description": "Descubre el portfolio de KOFFI Flaimoiye, desarrollador de software y estudiante de ingeniería en ciencia de datos, con proyectos web, móviles y de IA."
   }
 }

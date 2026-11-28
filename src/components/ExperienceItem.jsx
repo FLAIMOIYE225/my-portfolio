@@ -1,4 +1,3 @@
-import React from 'react';
 import { redirectToNewTab } from '../utils/navigation';
 import { useTranslation } from 'react-i18next';
 

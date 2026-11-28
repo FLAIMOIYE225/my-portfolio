@@ -1,4 +1,3 @@
-import React from 'react';
 import profile from '../assets/profile.png'; // Assure-toi d'avoir cette image dans tes assets
 import { useTranslation } from 'react-i18next';
 

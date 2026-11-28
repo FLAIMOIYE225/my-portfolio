@@ -106,5 +106,9 @@
     "copyright": "© {{year}} {{name}}. All rights reserved.",
     "madeWith": "Handcrafted with React & Tailwind",
     "scrollToTop": "Scroll to top"
+  },
+  "seo": {
+    "title": "KOFFI Flaimoiye | Software Developer & Data Science Student",
+    "description": "Explore the portfolio of KOFFI Flaimoiye, a software developer and data science engineering student creating web, mobile, and AI projects."
   }
 }

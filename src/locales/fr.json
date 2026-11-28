@@ -106,5 +106,9 @@
     "copyright": "© {{year}} {{name}}. Tous droits réservés.",
     "madeWith": "Conçu avec React & Tailwind",
     "scrollToTop": "Remonter en haut"
+  },
+  "seo": {
+    "title": "KOFFI Flaimoiye | Développeur logiciel & étudiant en data science",
+    "description": "Découvrez le portfolio de KOFFI Flaimoiye, développeur logiciel et étudiant en ingénierie de la science des données, passionné par le Web et l’IA."
   }
 }
